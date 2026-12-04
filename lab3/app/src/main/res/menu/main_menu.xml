@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="@string/menu_difficulty">
+        <menu>
+            <item
+                android:id="@+id/difficulty_easy"
+                android:title="@string/difficulty_easy" />
+            <item
+                android:id="@+id/difficulty_medium"
+                android:title="@string/difficulty_medium" />
+            <item
+                android:id="@+id/difficulty_hard"
+                android:title="@string/difficulty_hard" />
+        </menu>
+    </item>
+    <item android:title="@string/menu_language">
+        <menu>
+            <item
+                android:id="@+id/language_en"
+                android:title="@string/language_en" />
+            <item
+                android:id="@+id/language_uk"
+                android:title="@string/language_uk" />
+            <item
+                android:id="@+id/language_de"
+                android:title="@string/language_de" />
+        </menu>
+    </item>
+</menu>
