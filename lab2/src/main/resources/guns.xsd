@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+    <xs:element name="guns">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="gun" type="GunType" minOccurs="1" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="GunType">
+        <xs:sequence>
+            <xs:element name="model" type="NonEmptyString"/>
+            <xs:element name="origin" type="NonEmptyString"/>
+            <xs:element name="ttc" type="TtcType"/>
+            <xs:element name="material" type="MaterialType"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+        <xs:attribute name="handy" type="HandyType" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="TtcType">
+        <xs:sequence>
+            <xs:element name="firing-range" type="FiringRangeType"/>
+            <xs:element name="sighting-range" type="SightingRangeType"/>
+            <xs:element name="clip" type="xs:boolean"/>
+            <xs:element name="optics" type="xs:boolean"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:simpleType name="NonEmptyString">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="50"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="HandyType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="one-handed"/>
+            <xs:enumeration value="two-handed"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- close: 0-500 m, medium: 500-1000 m, far: 1000 m and more -->
+    <xs:simpleType name="FiringRangeType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="close"/>
+            <xs:enumeration value="medium"/>
+            <xs:enumeration value="far"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- sighting range in meters -->
+    <xs:simpleType name="SightingRangeType">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="5000"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="MaterialType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="steel"/>
+            <xs:enumeration value="aluminium"/>
+            <xs:enumeration value="polymer"/>
+            <xs:enumeration value="titanium"/>
+            <xs:enumeration value="wood"/>
+        </xs:restriction>
+    </xs:simpleType>
+</xs:schema>
