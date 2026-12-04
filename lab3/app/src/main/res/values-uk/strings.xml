@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Судоку</string>
+    <string name="title_with_difficulty">%1$s — %2$s</string>
+    <string name="board_description">Поле судоку</string>
+    <string name="enter_number">Ввести %1$d</string>
+    <string name="erase">Стерти</string>
+    <string name="check">Перевірити</string>
+    <string name="new_game">Нова гра</string>
+
+    <string name="menu_difficulty">Складність</string>
+    <string name="difficulty_easy">Легка</string>
+    <string name="difficulty_medium">Середня</string>
+    <string name="difficulty_hard">Складна</string>
+
+    <string name="menu_language">Мова</string>
+
+    <string name="check_solved">Вітаємо, судоку розв\'язано!</string>
+    <plurals name="check_errors">
+        <item quantity="one">%1$d клітинка порушує правила</item>
+        <item quantity="few">%1$d клітинки порушують правила</item>
+        <item quantity="many">%1$d клітинок порушують правила</item>
+        <item quantity="other">%1$d клітинки порушують правила</item>
+    </plurals>
+    <plurals name="check_incomplete">
+        <item quantity="one">Помилок немає, лишилась %1$d клітинка</item>
+        <item quantity="few">Помилок немає, лишилось %1$d клітинки</item>
+        <item quantity="many">Помилок немає, лишилось %1$d клітинок</item>
+        <item quantity="other">Помилок немає, лишилось %1$d клітинки</item>
+    </plurals>
+</resources>
