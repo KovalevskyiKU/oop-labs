@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<guns>
+    <gun id="g1" handy="one-handed">
+        <model>Glock 17</model>
+        <origin>Austria</origin>
+        <ttc>
+            <firing-range>close</firing-range>
+            <sighting-range>9000</sighting-range>
+            <clip>true</clip>
+            <optics>false</optics>
+        </ttc>
+        <material>polymer</material>
+    </gun>
+</guns>

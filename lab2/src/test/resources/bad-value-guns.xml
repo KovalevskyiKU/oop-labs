@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<guns>
+    <gun id="g1" handy="three-handed">
+        <model>Glock 17</model>
+    </gun>
+</guns>
